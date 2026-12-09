@@ -1,2 +1,10 @@
-#ignore cache
+# Spotify OAuth token caches written locally by spotipy
 .cache
+.cache*
+
+# Stray hostname and editor-backup copies of token caches or scripts
+pi@ssutl.local*
+
+# Python bytecode
+__pycache__/
+*.pyc
